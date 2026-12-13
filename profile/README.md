@@ -9,6 +9,7 @@ Hands-on projects by Rebecca Clarke, an AI engineer building Python systems arou
 | [**RAG Document Analysis**](https://github.com/systems-engineering-projects/rag-document-analysis-backend) | Semantic document search with grounded citations | FastAPI, PostgreSQL, pgvector |
 | [**Ledgerly**](https://github.com/systems-engineering-projects/ledgerly) | AI-assisted bookkeeping and document processing platform | FastAPI, PostgreSQL, pgvector, Ollama |
 | [**Study Pod**](https://github.com/systems-engineering-projects/study-pod) | PDF-to-podcast learning tool; interactive Q&A and teacher attribution planned. | Python, xAI Grok, xAI text-to-speech, pydub, FFmpeg. |
+| [**tokenyield**](https://github.com/systems-engineering-projects/tokenyield) | Measures LLM tokens that can be cut without lowering answer quality. Built with a Claude Code workflow: failing tests first, then code, then independent review, with hooks and CI. | Python, pytest, Claude Code, GitHub Actions |
 | [**Research Drafting Agent**](https://github.com/systems-engineering-projects/research-drafting-agent) | Multi-step AI research and drafting workflows | Python, LangGraph |
 | [**News Sentiment Analyzer**](https://github.com/systems-engineering-projects/news-sentiment-analyzer) | NLP pipeline with monitoring and deployment | FastAPI, MongoDB, Prometheus |
 | [**Phonemenal**](https://github.com/systems-engineering-projects/phonemenal) | Phonetic word-hiding search with heuristic pun ranking | FastAPI, Pydantic, CMUdict, wordfreq |
